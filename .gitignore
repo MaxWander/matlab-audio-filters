@@ -1,0 +1,28 @@
+# MATLAB autosaves, crash logs and generated files
+*.asv
+*.m~
+matlab_crash_dump.*
+/output/
+/slprj/
+/codegen/
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
